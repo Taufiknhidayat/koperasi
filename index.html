@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koperasi Syariah Al-Amanah - Modern dan Terpercaya</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Konfigurasi Tailwind untuk warna dan font -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'syariah-primary': '#047857', // Hijau Tua
+                        'syariah-secondary': '#FBBF24', // Emas
+                        'syariah-dark': '#1F2937', // Abu Gelap
+                        'syariah-light': '#F9FAFB', // Putih Kebiruan
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Menggunakan font Inter dari Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+        /* Animasi Latar Belakang Hero (Subtle Flowing Gradient) */
+        @keyframes gradient-shift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .hero-gradient {
+            background: linear-gradient(-45deg, #065F46, #047857, #10B981);
+            background-size: 400% 400%;
+            animation: gradient-shift 15s ease infinite;
+        }
+
+        /* Animasi Card Hover (Slight Lift and Shadow) */
+        .card-hover-effect {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover-effect:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Scroll Animation Utility (for a subtle fade-in on load) */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fadeIn {
+            animation: fadeIn 0.8s ease-out forwards;
+            opacity: 0; 
+            transform: translateY(20px);
+        }
+
+        /* Ensures smooth scroll behavior for modern navigation */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-syariah-light font-sans text-syariah-dark">
+
+    <!-- Navbar (Konsisten dan Sticky) -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="index.html" class="flex items-center space-x-2">
+                <svg class="w-8 h-8 text-syariah-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                </svg>
+                <span class="text-xl font-extrabold text-syariah-primary">AL-AMANAH</span>
+            </a>
+
+            <!-- Navigasi Desktop -->
+            <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#beranda" class="text-syariah-primary font-bold transition duration-300">Beranda</a>
+                <a href="#tentang" class="text-syariah-dark hover:text-syariah-primary transition duration-300">Tentang Kami</a>
+                <a href="produk.html#produk-detail" class="text-syariah-dark hover:text-syariah-primary transition duration-300">Produk</a>
+                <a href="#simulasi" class="text-syariah-dark hover:text-syariah-primary transition duration-300">Simulasi</a>
+                <a href="keanggotaan.html#hak-kewajiban" class="text-syariah-dark hover:text-syariah-primary transition duration-300">Keanggotaan</a>
+                <a href="kontak.html#kontak-lokasi" class="text-syariah-dark hover:text-syariah-primary transition duration-300">Kontak</a>
+            </nav>
+            
+            <!-- Mobile Menu Placeholder - Untuk implementasi nyata, ini akan menampilkan menu dropdown/sidebar -->
+            <button class="md:hidden text-syariah-primary p-2 rounded-lg hover:bg-gray-100" aria-label="Menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- 1. Hero Section (Responsive) -->
+        <section id="beranda" class="hero-gradient text-white py-20 sm:py-24 md:py-32">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <div class="animate-fadeIn" style="animation-delay: 0.1s;">
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold mb-4 leading-tight">
+                        Solusi Keuangan Syariah Modern dan Amanah
+                    </h1>
+                    <p class="text-lg sm:text-xl mb-8 opacity-90 max-w-3xl mx-auto">
+                        Tumbuhkan kekayaan Anda dengan prinsip **bagi hasil** yang adil dan transparan.
+                    </p>
+                    <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                        <a href="#simulasi" class="w-full sm:w-auto px-8 py-3 bg-syariah-secondary text-syariah-dark font-bold rounded-full shadow-lg hover:bg-yellow-400 transition duration-300 transform hover:scale-105">
+                            Coba Simulasi Pembiayaan
+                        </a>
+                        <a href="produk.html#produk-detail" class="w-full sm:w-auto px-8 py-3 bg-white bg-opacity-20 border border-white text-white font-semibold rounded-full hover:bg-white hover:text-syariah-primary transition duration-300 transform hover:scale-105">
+                            Lihat Produk Kami
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Statistik Koperasi (Fully Responsive Grid) -->
+        <section id="statistik" class="bg-white py-12 md:py-16 border-b border-gray-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 text-center">
+                    
+                    <div class="animate-fadeIn" style="animation-delay: 0.2s;">
+                        <span id="stat-anggota" class="text-3xl sm:text-5xl font-extrabold text-syariah-primary block">0</span>
+                        <p class="text-xs sm:text-sm uppercase tracking-wider text-gray-500 mt-1">Anggota Terdaftar</p>
+                    </div>
+                    
+                    <div class="animate-fadeIn" style="animation-delay: 0.4s;">
+                        <span id="stat-aset" class="text-3xl sm:text-5xl font-extrabold text-syariah-primary block">0</span>
+                        <p class="text-xs sm:text-sm uppercase tracking-wider text-gray-500 mt-1">Total Aset (M)</p>
+                    </div>
+
+                    <div class="animate-fadeIn" style="animation-delay: 0.6s;">
+                        <span id="stat-simpanan" class="text-3xl sm:text-5xl font-extrabold text-syariah-primary block">0</span>
+                        <p class="text-xs sm:text-sm uppercase tracking-wider text-gray-500 mt-1">Simpanan Pokok (M)</p>
+                    </div>
+
+                    <div class="animate-fadeIn" style="animation-delay: 0.8s;">
+                        <span id="stat-tahun" class="text-3xl sm:text-5xl font-extrabold text-syariah-primary block">0</span>
+                        <p class="text-xs sm:text-sm uppercase tracking-wider text-gray-500 mt-1">Tahun Beroperasi</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Section Prinsip Utama (Tentang Kami) -->
+        <section id="tentang" class="py-16 md:py-24 bg-syariah-light">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-syariah-dark mb-4">Prinsip Kami: Amanah & Transparan</h2>
+                    <p class="text-lg text-gray-600 max-w-2xl mx-auto">Landasan operasional kami sesuai syariat, memberikan ketenangan bagi setiap anggota.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    
+                    <!-- Card 1: Bebas Riba -->
+                    <div class="card-hover-effect bg-white p-6 rounded-xl shadow-lg border-t-4 border-syariah-primary text-center animate-fadeIn" style="animation-delay: 0.2s;">
+                        <div class="p-3 inline-block bg-syariah-primary rounded-full mb-4 shadow-md">
+                            <svg class="w-8 h-8 text-syariah-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.276a11.002 11.002 0 00-16.826 0l-1.059-1.06a8 8 0 0113.38-4.72l1.058 1.06a11.002 11.002 0 00-16.826 0"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Bebas Riba (Non-Interest)</h3>
+                        <p class="text-gray-500 text-sm">Semua produk dan transaksi didasarkan pada akad yang sah dan bebas dari unsur riba.</p>
+                    </div>
+
+                    <!-- Card 2: Bagi Hasil (Mudharabah) -->
+                    <div class="card-hover-effect bg-white p-6 rounded-xl shadow-lg border-t-4 border-syariah-primary text-center animate-fadeIn" style="animation-delay: 0.3s;">
+                        <div class="p-3 inline-block bg-syariah-primary rounded-full mb-4 shadow-md">
+                            <svg class="w-8 h-8 text-syariah-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.657 0 3 .895 3 2s-1.343 2-3 2 1.343 2 3 2m-6-2h-3m4 2v4m-3-2h3m6 0v4m-3-2h3m-6-2a9 9 0 100-18 9 9 0 000 18z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Bagi Hasil (Profit Sharing)</h3>
+                        <p class="text-gray-500 text-sm">Kami menerapkan sistem bagi hasil yang adil antara koperasi dan anggota.</p>
+                    </div>
+
+                    <!-- Card 3: Transparansi -->
+                    <div class="card-hover-effect bg-white p-6 rounded-xl shadow-lg border-t-4 border-syariah-primary text-center animate-fadeIn" style="animation-delay: 0.4s;">
+                        <div class="p-3 inline-block bg-syariah-primary rounded-full mb-4 shadow-md">
+                            <svg class="w-8 h-8 text-syariah-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.477 0 8.268 2.943 9.542 7-1.274 4.057-5.065 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Keterbukaan Informasi</h3>
+                        <p class="text-gray-500 text-sm">Anggota memiliki hak penuh untuk mengetahui laporan keuangan dan alokasi dana.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Section Produk/Layanan -->
+        <section id="produk" class="py-16 md:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <span class="text-syariah-primary font-semibold uppercase tracking-wider">Layanan Utama</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-syariah-dark mt-2">Pilihan Produk Sesuai Kebutuhan</h2>
+                </div>
+
+                <!-- Product Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                    
+                    <!-- Produk 1: Simpanan (Tabungan) -->
+                    <div class="bg-syariah-light p-8 rounded-xl shadow-xl border border-gray-100 card-hover-effect animate-fadeIn" style="animation-delay: 0.5s;">
+                        <div class="flex items-start space-x-6">
+                            <div class="p-4 bg-syariah-primary/10 rounded-xl">
+                                <svg class="w-10 h-10 text-syariah-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path></svg>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-syariah-dark mb-2">Simpanan Mudharabah</h3>
+                                <p class="text-gray-600 mb-4">Investasi dana Anda dengan akad bagi hasil. Dana dikelola untuk bisnis yang halal dan hasilnya dibagi secara proporsional.</p>
+                                <a href="produk.html#produk-detail" class="inline-flex items-center text-syariah-primary font-medium hover:underline">
+                                    Detail Simpanan
+                                    <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Produk 2: Pembiayaan (Kredit) -->
+                    <div class="bg-syariah-light p-8 rounded-xl shadow-xl border border-gray-100 card-hover-effect animate-fadeIn" style="animation-delay: 0.6s;">
+                        <div class="flex items-start space-x-6">
+                            <div class="p-4 bg-syariah-primary/10 rounded-xl">
+                                <svg class="w-10 h-10 text-syariah-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V6m3 6h6m6 0v-2m0 2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V6m-3 6a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V6"></path></svg>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-syariah-dark mb-2">Pembiayaan Murabahah</h3>
+                                <p class="text-gray-600 mb-4">Pembiayaan kebutuhan barang dengan sistem jual beli dan margin yang disepakati di awal.</p>
+                                <a href="#simulasi" class="inline-flex items-center text-syariah-primary font-medium hover:underline">
+                                    Ajukan Pembiayaan
+                                    <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Simulasi Pembiayaan (Fully Responsive, Flex Layout) -->
+        <section id="simulasi" class="py-16 md:py-24 bg-syariah-light">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-syariah-dark mb-4">Simulasi Pembiayaan Murabahah</h2>
+                    <p class="text-lg text-gray-600 max-w-2xl mx-auto">Hitung perkiraan angsuran bulanan Anda secara mandiri.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 bg-white p-6 sm:p-8 rounded-xl shadow-2xl animate-fadeIn" style="animation-delay: 0.7s;">
+                    
+                    <!-- Form Input -->
+                    <div>
+                        <h3 class="text-xl font-bold text-syariah-primary mb-6 border-b pb-2">Masukkan Kebutuhan Anda</h3>
+                        
+                        <div class="space-y-6">
+                            <!-- Input Jumlah Pembiayaan -->
+                            <div>
+                                <label for="jumlah_pembiayaan" class="block text-sm font-medium text-gray-700 mb-1">Jumlah Pembiayaan (Rp)</label>
+                                <input type="number" id="jumlah_pembiayaan" min="1000000" value="50000000" class="w-full p-3 border border-gray-300 rounded-lg text-syariah-dark focus:ring-syariah-primary focus:border-syariah-primary transition duration-300" placeholder="Contoh: 50000000">
+                                <p class="text-xs text-gray-500 mt-1">Minimal Rp 1.000.000</p>
+                            </div>
+                            
+                            <!-- Input Jangka Waktu -->
+                            <div>
+                                <label for="jangka_waktu" class="block text-sm font-medium text-gray-700 mb-1">Jangka Waktu (Bulan)</label>
+                                <select id="jangka_waktu" class="w-full p-3 border border-gray-300 rounded-lg text-syariah-dark focus:ring-syariah-primary focus:border-syariah-primary transition duration-300">
+                                    <option value="12">12 Bulan</option>
+                                    <option value="24" selected>24 Bulan</option>
+                                    <option value="36">36 Bulan</option>
+                                    <option value="48">48 Bulan</option>
+                                    <option value="60">60 Bulan</option>
+                                </select>
+                            </div>
+
+                            <button onclick="hitungSimulasi()" class="w-full py-3 bg-syariah-primary text-white font-bold rounded-lg shadow-md hover:bg-green-700 transition duration-300 transform hover:scale-[1.01]">
+                                Hitung Angsuran
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Hasil Simulasi -->
+                    <div>
+                        <h3 class="text-xl font-bold text-syariah-primary mb-6 border-b pb-2">Ringkasan Hasil</h3>
+                        
+                        <div id="simulasi_hasil" class="space-y-3 p-4 bg-syariah-light rounded-lg">
+                            <p class="text-gray-500 italic">Tekan 'Hitung Angsuran' untuk melihat hasilnya.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Testimoni Anggota (Responsive Grid) -->
+        <section id="testimoni" class="py-16 md:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <span class="text-syariah-primary font-semibold uppercase tracking-wider">Kepercayaan Anggota</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-syariah-dark mt-2">Apa Kata Mereka?</h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Testimoni 1 -->
+                    <div class="bg-syariah-light p-6 rounded-xl shadow-lg border-t-4 border-syariah-secondary animate-fadeIn" style="animation-delay: 0.9s;">
+                        <p class="italic text-gray-700 mb-4">"Pelayanan cepat dan transparan. Saya mendapatkan pembiayaan untuk modal usaha dengan akad Murabahah yang jelas dan tanpa keraguan."</p>
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/40x40/047857/FBBF24?text=JA" onerror="this.onerror=null; this.src='https://placehold.co/40x40/047857/FBBF24?text=JA';" alt="Foto Anggota" class="w-10 h-10 rounded-full mr-3">
+                            <div>
+                                <p class="font-bold text-syariah-dark">Joko Abdullah</p>
+                                <p class="text-sm text-gray-500">Anggota Sejak 2021</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimoni 2 -->
+                    <div class="bg-syariah-light p-6 rounded-xl shadow-lg border-t-4 border-syariah-secondary animate-fadeIn" style="animation-delay: 1.0s;">
+                        <p class="italic text-gray-700 mb-4">"Simpanan Mudharabah di Al-Amanah memberikan hasil yang kompetitif dan saya tenang karena tahu dana saya dikelola sesuai syariat."</p>
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/40x40/047857/FBBF24?text=SN" onerror="this.onerror=null; this.src='https://placehold.co/40x40/047857/FBBF24?text=SN';" alt="Foto Anggota" class="w-10 h-10 rounded-full mr-3">
+                            <div>
+                                <p class="font-bold text-syariah-dark">Siti Nuraini</p>
+                                <p class="text-sm text-gray-500">Pebisnis UMKM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimoni 3 -->
+                    <div class="bg-syariah-light p-6 rounded-xl shadow-lg border-t-4 border-syariah-secondary animate-fadeIn" style="animation-delay: 1.1s;">
+                        <p class="italic text-gray-700 mb-4">"Saya mengapresiasi kejelasan informasi keuangan yang diberikan. Benar-benar sesuai dengan namanya, Al-Amanah, sangat terpercaya."</p>
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/40x40/047857/FBBF24?text=FH" onerror="this.onerror=null; this.src='https://placehold.co/40x40/047857/FBBF24?text=FH';" alt="Foto Anggota" class="w-10 h-10 rounded-full mr-3">
+                            <div>
+                                <p class="font-bold text-syariah-dark">Fahrul Huda</p>
+                                <p class="text-sm text-gray-500">Karyawan Swasta</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. CTA Keanggotaan -->
+        <section id="keanggotaan-cta" class="bg-syariah-primary py-16 md:py-20 text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <div class="max-w-3xl mx-auto animate-fadeIn" style="animation-delay: 1.2s;">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold mb-4">Mari Jadi Bagian dari Keluarga Besar Kami</h2>
+                    <p class="text-lg opacity-80 mb-8">Dapatkan manfaat bagi hasil, layanan syariah terpercaya, dan berkontribusi pada ekonomi umat.</p>
+                    <a href="keanggotaan.html#proses-daftar" class="px-10 py-4 bg-syariah-secondary text-syariah-dark font-bold rounded-full text-lg shadow-2xl hover:bg-yellow-400 transition duration-300 transform hover:scale-105">
+                        Gabung Koperasi
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Footer (Responsive) -->
+        <footer id="kontak" class="bg-syariah-dark text-white pt-12 pb-8">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-4 gap-8 mb-8 border-b border-gray-700 pb-8">
+                    
+                    <!-- Kolom 1: Logo & Deskripsi Singkat -->
+                    <div>
+                        <a href="index.html" class="flex items-center space-x-2 mb-3">
+                            <span class="text-2xl font-extrabold text-syariah-secondary">AL-AMANAH</span>
+                        </a>
+                        <p class="text-sm text-gray-400">Koperasi Syariah yang mengedepankan amanah dan keberkahan dalam setiap transaksi.</p>
+                    </div>
+
+                    <!-- Kolom 2: Navigasi Cepat -->
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4 text-syariah-secondary">Navigasi</h4>
+                        <ul class="space-y-2 text-sm text-gray-400">
+                            <li><a href="#beranda" class="hover:text-syariah-light transition duration-200">Beranda</a></li>
+                            <li><a href="#tentang" class="hover:text-syariah-light transition duration-200">Tentang Kami</a></li>
+                            <li><a href="produk.html#produk-detail" class="hover:text-syariah-light transition duration-200">Produk</a></li>
+                            <li><a href="#simulasi" class="hover:text-syariah-light transition duration-200">Simulasi</a></li>
+                            <li><a href="keanggotaan.html#hak-kewajiban" class="hover:text-syariah-light transition duration-200">Keanggotaan</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Kolom 3: Kontak -->
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4 text-syariah-secondary">Hubungi Kami</h4>
+                        <ul class="space-y-2 text-sm text-gray-400">
+                            <li>Email: info@alamanahtrusted.com</li>
+                            <li>Telp: (021) 555-6789</li>
+                            <li>Alamat: Jl. Keberkahan No. 10, Jakarta</li>
+                        </ul>
+                    </div>
+
+                    <!-- Kolom 4: Media Sosial -->
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4 text-syariah-secondary">Ikuti Kami</h4>
+                        <div class="flex space-x-4">
+                            <!-- Placeholder Icons for Social Media -->
+                            <a href="#" class="text-gray-400 hover:text-syariah-secondary transition duration-300">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.477 2 2 6.477 2 12c0 5.147 3.653 9.423 8.411 10.371v-7.389h-2.54v-2.985h2.54V9.45c0-2.518 1.538-3.89 3.784-3.89 1.087 0 2.022.081 2.296.117v2.664l-1.583.001c-1.248 0-1.49.593-1.49 1.467v1.936h2.989l-.391 2.985h-2.598v7.915C18.373 21.43 22 16.942 22 12c0-5.523-4.477-10-10-10z"/></svg>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-syariah-secondary transition duration-300">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.013 4.858.071l4.043.195c.57.027.876.136 1.054.296s.269.484.296 1.054l.195 4.043c.058 1.274.071 1.654.071 4.858s-.013 3.584-.071 4.858l-.195 4.043c-.027.57-.136.876-.296 1.054s-.484.269-1.054.296l-4.043.195c-1.274.058-1.654.071-4.858.071s-3.584-.013-4.858-.071l-4.043-.195c-.57-.027-.876-.136-1.054-.296s-.269-.484-.296-1.054l-.195-4.043c-.058-1.274-.071-1.654-.071-4.858s.013-3.584.071-4.858l.195-4.043c.027-.57.136-.876.296-1.054s.484-.269 1.054-.296l4.043-.195c1.274-.058 1.654-.071 4.858-.071zm0-2.163c-3.267 0-3.673.014-4.954.071l-4.14 2c-1.273.058-2.074.568-2.875 1.369s-.815 1.602-.873 2.875l-2 4.14c-.057 1.28-.071 1.687-.071 4.954s.014 3.673.071 4.954l2 4.14c.058 1.273.568 2.074 1.369 2.875s1.602.815 2.875.873l4.14 2c1.28.057 1.687.071 4.954.071s3.673-.014 4.954-.071l4.14-2c1.273-.058 2.074-.568 2.875-1.369s.815-1.602.873-2.875l2-4.14c.057-1.28.071-1.687.071-4.954s-.014-3.673-.071-4.954l-2-4.14c-.058-1.273-.568-2.074-1.369-2.875s-1.602-.815-2.875-.873l-4.14-2c-1.28-.057-1.687-.071-4.954-.071z"/></svg>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-syariah-secondary transition duration-300">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.153C17.072 2.375 14.88 2.94 12.636 2.884c-2.245.056-4.437-.51-6.266-1.729-.636-.421-1.127-1.077-1.399-1.815-.272-.738-.282-1.536-.03-2.292.253-.756.776-1.38 1.528-1.782.752-.402 1.611-.531 2.458-.387.846.144 1.637.545 2.292 1.157.655.612 1.122 1.391 1.39 2.228.268.837.24 1.713-.085 2.535-1.187-.042-2.378-.042-3.567-.001-.01.12-.02.24-.03.36-.01.12-.01.24-.01.36-.007 1.408-.344 2.815-1.037 4.123-.693 1.308-1.724 2.463-3.09 3.398-1.365.935-2.932 1.57-4.57 1.879-1.638.309-3.32.285-4.93-.069-1.61-.354-3.136-.988-4.498-1.898-1.362-.91-2.52-2.065-3.418-3.373-.898-1.308-1.503-2.768-1.777-4.286-.274-1.518-.12-3.08.45-4.576 1.464 2.204 3.652 3.868 6.166 4.795 2.514.927 5.176 1.076 7.749.431.12.01.24.02.36.03.12.01.24.01.36.01 1.773-.008 3.546-.008 5.32-.008 1.115-.008 2.23-.008 3.344-.008 1.114 0 2.228 0 3.342 0 .092.008.184.016.276.024.092.008.184.016.276.024 1.54.34 2.923 1.14 4.07 2.372 1.147 1.233 1.95 2.673 2.372 4.254.422 1.581.442 3.204.05 4.795-.392 1.591-1.196 3.031-2.372 4.254-1.176 1.223-2.616 2.026-4.254 2.372-1.638.346-3.36.326-5.022-.054-1.662-.38-3.14-1.184-4.303-2.372-1.163-1.188-1.854-2.67-2.072-4.254-.218-1.584-.047-3.207.51-4.795z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Copyright -->
+                <div class="text-center text-sm text-gray-500 pt-4">
+                    &copy; 2024 Koperasi Syariah Al-Amanah. Semua Hak Dilindungi.
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        // Data Statistik untuk Animasi Counter
+        const statsData = [
+            { id: 'stat-anggota', target: 5400, unit: '' },
+            { id: 'stat-aset', target: 125, unit: 'M' },
+            { id: 'stat-simpanan', target: 89, unit: 'M' },
+            { id: 'stat-tahun', target: 15, unit: '+' }
+        ];
+
+        // Fungsi Animasi Counter
+        function animateCounter(id, target, unit) {
+            const element = document.getElementById(id);
+            if (!element) return; // Guard clause
+            
+            let start = 0;
+            const duration = 2000; 
+            const startTime = performance.now();
+
+            function updateCounter(currentTime) {
+                const elapsedTime = currentTime - startTime;
+                const progress = Math.min(elapsedTime / duration, 1);
+                let currentValue = progress * target;
+
+                // Memastikan tampilan angka tetap integer atau menyesuaikan dengan unit 'M'
+                if (unit === 'M') {
+                    // Hanya membulatkan untuk nilai M agar tetap terlihat seperti '125M'
+                    currentValue = Math.round(currentValue);
+                } else if (unit === '+') {
+                    currentValue = Math.floor(currentValue);
+                } else {
+                    currentValue = Math.floor(currentValue);
+                }
+                
+                element.textContent = currentValue.toLocaleString('id-ID') + unit;
+
+                if (progress < 1) {
+                    requestAnimationFrame(updateCounter);
+                } else {
+                    // Pastikan nilai akhir tepat
+                    element.textContent = target.toLocaleString('id-ID') + unit;
+                }
+            }
+            requestAnimationFrame(updateCounter);
+        }
+
+        // Fungsi Simulasi Pembiayaan
+        function hitungSimulasi() {
+            const jumlahInput = document.getElementById('jumlah_pembiayaan');
+            const waktuInput = document.getElementById('jangka_waktu');
+            const hasilDiv = document.getElementById('simulasi_hasil');
+
+            const pokok = parseFloat(jumlahInput.value);
+            const jangkaWaktuBulan = parseInt(waktuInput.value);
+            
+            // Validasi Input
+            if (isNaN(pokok) || pokok <= 0 || pokok < 1000000) {
+                alert('Mohon masukkan jumlah pembiayaan yang valid (minimal Rp 1.000.000).');
+                return;
+            }
+
+            const marginTahunan = 0.05; // 5% flat per tahun (contoh)
+            
+            const marginTotal = pokok * marginTahunan * (jangkaWaktuBulan / 12);
+            const totalPengembalian = pokok + marginTotal;
+            const angsuranBulanan = totalPengembalian / jangkaWaktuBulan;
+
+            // Fungsi utilitas untuk memformat ke Rupiah
+            const formatRupiah = (angka) => {
+                return 'Rp ' + angka.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+            };
+
+            // Menampilkan Hasil
+            hasilDiv.innerHTML = `
+                <div class="space-y-3 text-sm">
+                    <div class="flex justify-between p-2 bg-white rounded-lg shadow-sm">
+                        <span class="font-medium text-gray-700">Pokok Pembiayaan</span>
+                        <span class="font-bold text-syariah-primary">${formatRupiah(pokok)}</span>
+                    </div>
+                    <div class="flex justify-between p-2 bg-white rounded-lg shadow-sm">
+                        <span class="font-medium text-gray-700">Total Margin (Est. 5% Flat/Tahun)</span>
+                        <span class="font-bold text-syariah-primary">${formatRupiah(marginTotal)}</span>
+                    </div>
+                    <div class="flex justify-between p-3 bg-syariah-secondary rounded-lg shadow-lg mt-4">
+                        <span class="text-base font-bold text-syariah-dark">Angsuran Bulanan (${jangkaWaktuBulan} Bulan)</span>
+                        <span class="text-lg font-extrabold text-syariah-dark">${formatRupiah(angsuranBulanan)}</span>
+                    </div>
+                    <p class="text-xs text-gray-600 pt-2 italic">*Hasil simulasi ini adalah perkiraan dan tidak mengikat. Hubungi kami untuk penawaran resmi.</p>
+                </div>
+            `;
+        }
+        
+        // Fungsi pengganti alert (Custom UI Message Box)
+        function alert(message) {
+            const modal = document.createElement('div');
+            modal.style.cssText = "position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); background: white; padding: 25px; border-radius: 10px; box-shadow: 0 4px 20px rgba(4, 120, 87, 0.3); z-index: 1000; max-width: 90%; text-align: center;";
+            modal.innerHTML = `
+                <p class="font-bold text-lg text-syariah-primary mb-4">${message}</p>
+                <button onclick="this.parentNode.remove()" class="bg-syariah-primary text-white font-semibold py-2 px-6 rounded-full hover:bg-green-700 transition">
+                    OK
+                </button>
+            `;
+            document.body.appendChild(modal);
+        }
+
+
+        // Observer untuk Animasi Fade-In (Jalankan saat elemen terlihat)
+        const fadeInObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.animate-fadeIn').forEach(element => {
+            fadeInObserver.observe(element);
+        });
+
+        // Observer untuk Animasi Counter (Hanya jalankan sekali saat statistik terlihat)
+        const statsSection = document.getElementById('statistik');
+        if (statsSection) {
+            const statsObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        statsData.forEach(stat => {
+                            animateCounter(stat.id, stat.target, stat.unit);
+                        });
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.5 });
+            statsObserver.observe(statsSection);
+        }
+    </script>
+</body>
+</html>

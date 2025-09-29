@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak Kami - Koperasi Syariah Al-Amanah</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'syariah-primary': '#047857', // Hijau Tua
+                        'syariah-secondary': '#FBBF24', // Emas
+                        'syariah-dark': '#1F2937', // Abu Gelap
+                        'syariah-light': '#F9FAFB', // Putih Kebiruan
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+        html { scroll-behavior: smooth; }
+
+        .card-lift-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-lift-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fadeIn {
+            animation: fadeIn 0.8s ease-out forwards;
+            opacity: 0; 
+            transform: translateY(20px);
+        }
+    </style>
+</head>
+<body class="bg-syariah-light font-sans text-syariah-dark">
+
+    <!-- Navbar (Konsisten dan Sticky) -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="index.html" class="flex items-center space-x-2">
+                <svg class="w-8 h-8 text-syariah-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                </svg>
+                <span class="text-xl font-extrabold text-syariah-primary">AL-AMANAH</span>
+            </a>
+
+            <!-- Navigasi Desktop -->
+            <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="index.html#beranda" class="text-syariah-dark hover:text-syariah-primary transition duration-300">Beranda</a>
+                <a href="index.html#tentang" class="text-syariah-dark hover:text-syariah-primary transition duration-300">Tentang Kami</a>
+                <a href="produk.html#produk-detail" class="text-syariah-dark hover:text-syariah-primary transition duration-300">Produk</a>
+                <a href="index.html#simulasi" class="text-syariah-dark hover:text-syariah-primary transition duration-300">Simulasi</a>
+                <a href="keanggotaan.html#hak-kewajiban" class="text-syariah-dark hover:text-syariah-primary transition duration-300">Keanggotaan</a>
+                <a href="#kontak-lokasi" class="text-syariah-primary font-bold transition duration-300">Kontak</a>
+            </nav>
+
+            <!-- Mobile Menu Placeholder -->
+            <button class="md:hidden text-syariah-primary p-2 rounded-lg hover:bg-gray-100" aria-label="Menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- 1. Hero Kontak -->
+        <section class="bg-syariah-primary pt-16 pb-12 text-white shadow-xl">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="animate-fadeIn">
+                    <h1 class="text-3xl sm:text-5xl font-extrabold mb-3">
+                        Hubungi Kami
+                    </h1>
+                    <p class="text-lg sm:text-xl opacity-90 max-w-4xl">
+                        Kami siap membantu Anda. Silakan kirim pesan atau kunjungi kantor pusat kami.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Detail Kontak & Form (Responsive Dual Column) -->
+        <section id="kontak-lokasi" class="py-16 md:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    
+                    <!-- Kolom Kiri: Detail Kontak -->
+                    <div class="space-y-10 animate-fadeIn" style="animation-delay: 0.2s;">
+                        <h2 class="text-3xl font-extrabold text-syariah-dark border-b pb-2">Informasi Kantor Pusat</h2>
+
+                        <!-- Grid Info Kontak (Responsive) -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            
+                            <!-- Card 1: Alamat -->
+                            <div class="bg-syariah-light p-6 rounded-xl shadow-md card-lift-hover">
+                                <svg class="w-8 h-8 text-syariah-primary mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                                <h3 class="font-bold text-xl mb-1">Alamat Kantor</h3>
+                                <p class="text-gray-600 text-sm">Jl. Keberkahan No. 10, RT 05 RW 02, Jakarta Selatan, Indonesia 12190</p>
+                            </div>
+
+                            <!-- Card 2: Telepon -->
+                            <div class="bg-syariah-light p-6 rounded-xl shadow-md card-lift-hover">
+                                <svg class="w-8 h-8 text-syariah-primary mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                                <h3 class="font-bold text-xl mb-1">Telepon & WhatsApp</h3>
+                                <p class="text-syariah-dark font-semibold">(021) 555-6789</p>
+                                <p class="text-syariah-primary font-semibold">WA: 0812-3456-7890</p>
+                            </div>
+                            
+                            <!-- Card 3: Email -->
+                            <div class="bg-syariah-light p-6 rounded-xl shadow-md card-lift-hover">
+                                <svg class="w-8 h-8 text-syariah-primary mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.263L20 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                                <h3 class="font-bold text-xl mb-1">Dukungan Email</h3>
+                                <p class="text-gray-600">info@alamanahtrusted.com</p>
+                                <p class="text-gray-600">dukungan@alamanahtrusted.com</p>
+                            </div>
+                            
+                            <!-- Card 4: Jam Kerja -->
+                            <div class="bg-syariah-light p-6 rounded-xl shadow-md card-lift-hover">
+                                <svg class="w-8 h-8 text-syariah-primary mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-4 4V3m0 18H8a2 2 0 01-2-2V9a2 2 0 012-2h8a2 2 0 012 2v10a2 2 0 01-2 2h-4z"></path></svg>
+                                <h3 class="font-bold text-xl mb-1">Jam Operasional</h3>
+                                <p class="text-gray-600">Senin - Jumat: 08.00 - 16.00 WIB</p>
+                                <p class="text-gray-600">Sabtu: 08.00 - 12.00 WIB</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Kolom Kanan: Formulir Pendaftaran Minat (Updated) -->
+                    <div class="animate-fadeIn" style="animation-delay: 0.4s;">
+                        <h2 class="text-3xl font-extrabold text-syariah-dark mb-6 border-b pb-2">Formulir Minat Keanggotaan</h2>
+                        <!-- FIX: Mengubah form dari bg-syariah-primary menjadi bg-white, menggunakan shadow-2xl dan border-t-4 sebagai aksen -->
+                        <form id="contactForm" class="space-y-4 bg-white p-8 rounded-xl shadow-2xl border-t-4 border-syariah-primary"> 
+                            
+                            <!-- Nama -->
+                            <div>
+                                <label for="nama" class="block text-sm font-medium mb-1 text-syariah-dark">Nama Lengkap</label>
+                                <input type="text" id="nama" name="nama" required class="w-full p-3 border border-gray-300 rounded-lg text-syariah-dark focus:ring-syariah-secondary focus:border-syariah-secondary transition">
+                            </div>
+
+                            <!-- Nomor HP (BARU) -->
+                            <div>
+                                <label for="phone" class="block text-sm font-medium mb-1 text-syariah-dark">Nomor Telepon / HP (WhatsApp)</label>
+                                <input type="tel" id="phone" name="phone" required class="w-full p-3 border border-gray-300 rounded-lg text-syariah-dark focus:ring-syariah-secondary focus:border-syariah-secondary transition" placeholder="Contoh: 081234567890">
+                            </div>
+
+                            <!-- Email -->
+                            <div>
+                                <label for="email" class="block text-sm font-medium mb-1 text-syariah-dark">Alamat Email</label>
+                                <input type="email" id="email" name="email" required class="w-full p-3 border border-gray-300 rounded-lg text-syariah-dark focus:ring-syariah-secondary focus:border-syariah-secondary transition">
+                            </div>
+
+                            <!-- Minat Produk (BARU) -->
+                            <div>
+                                <label for="minat" class="block text-sm font-medium mb-1 text-syariah-dark">Minat Produk Utama</label>
+                                <select id="minat" name="minat" required class="w-full p-3 border border-gray-300 rounded-lg text-syariah-dark focus:ring-syariah-secondary focus:border-syariah-secondary transition">
+                                    <option value="" disabled selected>Pilih salah satu</option>
+                                    <option value="simpanan">Simpanan & Investasi</option>
+                                    <option value="pembiayaan">Pembiayaan (Kredit)</option>
+                                    <option value="umum">Informasi Umum Keanggotaan</option>
+                                </select>
+                            </div>
+
+                            <!-- Keterangan Tambahan (Diperbarui) -->
+                            <div>
+                                <label for="pesan" class="block text-sm font-medium mb-1 text-syariah-dark">Kebutuhan Anda / Keterangan Tambahan</label>
+                                <textarea id="pesan" name="pesan" rows="3" required class="w-full p-3 border border-gray-300 rounded-lg text-syariah-dark focus:ring-syariah-secondary focus:border-syariah-secondary transition"></textarea>
+                            </div>
+
+                            <!-- FIX: Mengganti tombol agar menggunakan warna primary (hijau) yang lebih menonjol di latar putih -->
+                            <button type="submit" class="w-full py-3 bg-syariah-primary text-white font-bold rounded-lg shadow-lg hover:bg-green-700 transition duration-300 transform hover:scale-[1.01]">
+                                Ajukan Minat Keanggotaan
+                            </button>
+                        </form>
+                        <p class="text-xs text-gray-500 mt-3 text-center">*Formulir ini adalah contoh, perlu integrasi backend untuk pengiriman data.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Lokasi Kami (Map Embed) -->
+        <section class="py-16 md:py-24 bg-syariah-light">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-extrabold text-syariah-dark mb-6 text-center animate-fadeIn" style="animation-delay: 0.6s;">Temukan Lokasi Kami</h2>
+                
+                <div class="rounded-xl overflow-hidden shadow-2xl animate-fadeIn" style="animation-delay: 0.8s;">
+                    <!-- Placeholder Peta Responsive (menggunakan iframe dan intrinsic ratio) -->
+                    <div class="w-full" style="position: relative; padding-bottom: 56.25%; height: 0;">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.446808794833!2d106.82057531476882!3d-6.175402495528075!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f5d341b5a2b1%3A0x6b1f2b2c1d8a3d6d!2sMonumen%20Nasional!5e0!3m2!1sid!2sid!4v1634567890123!5m2!1sid!2sid" 
+                            width="100%" 
+                            height="450" 
+                            style="border:0; position: absolute; top: 0; left: 0; width: 100%; height: 100%;" 
+                            allowfullscreen="" 
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    <p class="text-xs text-gray-600 mt-2 text-center">*Lokasi peta adalah placeholder (Monas) untuk demonstrasi.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Footer (Konsisten) -->
+        <footer class="bg-syariah-dark text-white pt-12 pb-8">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-4 gap-8 mb-8 border-b border-gray-700 pb-8">
+                    
+                    <!-- Kolom 1: Logo & Deskripsi Singkat -->
+                    <div>
+                        <a href="index.html" class="flex items-center space-x-2 mb-3">
+                            <span class="text-2xl font-extrabold text-syariah-secondary">AL-AMANAH</span>
+                        </a>
+                        <p class="text-sm text-gray-400">Koperasi Syariah yang mengedepankan amanah dan keberkahan dalam setiap transaksi.</p>
+                    </div>
+
+                    <!-- Kolom 2: Navigasi Cepat -->
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4 text-syariah-secondary">Navigasi</h4>
+                        <ul class="space-y-2 text-sm text-gray-400">
+                            <li><a href="index.html#beranda" class="hover:text-syariah-light transition duration-200">Beranda</a></li>
+                            <li><a href="index.html#tentang" class="hover:text-syariah-light transition duration-200">Tentang Kami</a></li>
+                            <li><a href="produk.html#produk-detail" class="hover:text-syariah-light transition duration-200">Produk</a></li>
+                            <li><a href="index.html#simulasi" class="hover:text-syariah-light transition duration-200">Simulasi</a></li>
+                            <li><a href="keanggotaan.html#hak-kewajiban" class="hover:text-syariah-light transition duration-200">Keanggotaan</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Kolom 3: Kontak -->
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4 text-syariah-secondary">Hubungi Kami</h4>
+                        <ul class="space-y-2 text-sm text-gray-400">
+                            <li>Email: info@alamanahtrusted.com</li>
+                            <li>Telp: (021) 555-6789</li>
+                            <li>Alamat: Jl. Keberkahan No. 10, Jakarta</li>
+                        </ul>
+                    </div>
+
+                    <!-- Kolom 4: Media Sosial -->
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4 text-syariah-secondary">Ikuti Kami</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-syariah-secondary transition duration-300">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.477 2 2 6.477 2 12c0 5.147 3.653 9.423 8.411 10.371v-7.389h-2.54v-2.985h2.54V9.45c0-2.518 1.538-3.89 3.784-3.89 1.087 0 2.022.081 2.296.117v2.664l-1.583.001c-1.248 0-1.49.593-1.49 1.467v1.936h2.989l-.391 2.985h-2.598v7.915C18.373 21.43 22 16.942 22 12c0-5.523-4.477-10-10-10z"/></svg>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-syariah-secondary transition duration-300">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.013 4.858.071l4.043.195c.57.027.876.136 1.054.296s.269.484.296 1.054l.195 4.043c.058 1.274.071 1.654.071 4.858s-.013 3.584-.071 4.858l-.195 4.043c-.027.57-.136.876-.296 1.054s-.484.269-1.054.296l-4.043.195c-1.274.058-1.654.071-4.858.071s-3.584-.013-4.858-.071l-4.043-.195c-.57-.027-.876-.136-1.054-.296s-.269-.484-.296-1.054l-.195-4.043c-.058-1.274-.071-1.654-.071-4.858s.013-3.584.071-4.858l.195-4.043c.027-.57.136-.876.296-1.054s.484-.269 1.054-.296l4.043-.195c1.274-.058 1.654-.071 4.858-.071zm0-2.163c-3.267 0-3.673.014-4.954.071l-4.14 2c-1.273.058-2.074.568-2.875 1.369s-.815 1.602-.873 2.875l-2 4.14c-.057 1.28-.071 1.687-.071 4.954s.014 3.673.071 4.954l2 4.14c.058 1.273.568 2.074 1.369 2.875s1.602.815 2.875.873l4.14 2c1.28.057 1.687.071 4.954.071s3.673-.014 4.954-.071l4.14-2c1.273-.058 2.074-.568 2.875-1.369s.815-1.602.873-2.875l2-4.14c.057-1.28.071-1.687.071-4.954s-.014-3.673-.071-4.954l-2-4.14c-.058-1.273-.568-2.074-1.369-2.875s-1.602-.815-2.875-.873l-4.14-2c-1.28-.057-1.687-.071-4.954-.071z"/></svg>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-syariah-secondary transition duration-300">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.901 1.153C17.072 2.375 14.88 2.94 12.636 2.884c-2.245.056-4.437-.51-6.266-1.729-.636-.421-1.127-1.077-1.399-1.815-.272-.738-.282-1.536-.03-2.292.253-.756.776-1.38 1.528-1.782.752-.402 1.611-.531 2.458-.387.846.144 1.637.545 2.292 1.157.655.612 1.122 1.391 1.39 2.228.268.837.24 1.713-.085 2.535-1.187-.042-2.378-.042-3.567-.001-.01.12-.02.24-.03.36-.01.12-.01.24-.01.36-.007 1.408-.344 2.815-1.037 4.123-.693 1.308-1.724 2.463-3.09 3.398-1.365.935-2.932 1.57-4.57 1.879-1.638.309-3.32.285-4.93-.069-1.61-.354-3.136-.988-4.498-1.898-1.362-.91-2.52-2.065-3.418-3.373-.898-1.308-1.503-2.768-1.777-4.286-.274-1.518-.12-3.08.45-4.576 1.464 2.204 3.652 3.868 6.166 4.795 2.514.927 5.176 1.076 7.749.431.12.01.24.02.36.03.12.01.24.01.36.01 1.773-.008 3.546-.008 5.32-.008 1.115-.008 2.23-.008 3.344-.008 1.114 0 2.228 0 3.342 0 .092.008.184.016.276.024.092.008.184.016.276.024 1.54.34 2.923 1.14 4.07 2.372 1.147 1.233 1.95 2.673 2.372 4.254.422 1.581.442 3.204.05 4.795-.392 1.591-1.196 3.031-2.372 4.254-1.176 1.223-2.616 2.026-4.254 2.372-1.638.346-3.36.326-5.022-.054-1.662-.38-3.14-1.184-4.303-2.372-1.163-1.188-1.854-2.67-2.072-4.254-.218-1.584-.047-3.207.51-4.795z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Copyright -->
+                <div class="text-center text-sm text-gray-500 pt-4">
+                    &copy; 2024 Koperasi Syariah Al-Amanah. Semua Hak Dilindungi.
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        // Fungsi untuk menjalankan animasi Fade-In saat elemen masuk viewport
+        const fadeInObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.1 
+        });
+
+        document.querySelectorAll('.animate-fadeIn').forEach(element => {
+            fadeInObserver.observe(element);
+        });
+        
+        // Fungsi pengganti alert (Custom UI Message Box)
+        function alert(message) {
+            const modal = document.createElement('div');
+            modal.style.cssText = "position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); background: white; padding: 25px; border-radius: 10px; box-shadow: 0 4px 20px rgba(4, 120, 87, 0.3); z-index: 1000; max-width: 90%; text-align: center;";
+            modal.innerHTML = `
+                <p class="font-bold text-lg text-syariah-primary mb-4">${message}</p>
+                <button onclick="this.parentNode.remove()" class="bg-syariah-primary text-white font-semibold py-2 px-6 rounded-full hover:bg-green-700 transition">
+                    OK
+                </button>
+            `;
+            document.body.appendChild(modal);
+        }
+
+        // Handle form submission to prevent redirect and show custom alert (Updated message)
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            // Implementasi pengiriman data ke server akan dilakukan di backend
+            alert('Terima kasih atas minat Anda! Tim kami akan segera menghubungi Anda melalui WhatsApp untuk memproses pengajuan keanggotaan.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
